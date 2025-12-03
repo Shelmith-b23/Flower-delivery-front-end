@@ -1,0 +1,137 @@
+/* Base styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+  color: #333;
+}
+
+/* App container */
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Topbar / header */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.topbar h1 {
+  cursor: pointer;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1976d2;
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.topbar h1:hover {
+  color: #0d47a1;
+}
+
+/* Navigation buttons */
+nav button {
+  margin-left: 12px;
+  padding: 10px 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #1976d2;
+  color: white;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+nav button:hover {
+  background: #0d47a1;
+  transform: translateY(-2px);
+}
+
+/* Grid layout for flower cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+  padding: 12px 0;
+}
+
+/* Individual card */
+.card {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Flower image */
+img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  height: 160px;
+  margin-bottom: 12px;
+  transition: transform 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+/* Flower title */
+.card h3 {
+  font-size: 20px;
+  margin: 8px 0 4px;
+  color: #1976d2;
+  text-align: center;
+}
+
+/* Flower description */
+.card p {
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* Price */
+.price {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+/* Buttons */
+.button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #1976d2;
+  color: white;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.button:hover {
+  background: #0d47a1;
+  transform: translateY(-2px);
+}
